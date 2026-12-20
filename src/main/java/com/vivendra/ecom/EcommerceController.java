@@ -1,3 +1,4 @@
+package com.vivendra.ecom;
 import org.springframework.web.bind.annotation.*;
 
 @RestController

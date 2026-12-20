@@ -1,3 +1,4 @@
+package com.vivendra.ecom;
 public class Product {
     private final String id;
     private final String name;
