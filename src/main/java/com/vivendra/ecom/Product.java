@@ -1,8 +1,18 @@
 package com.vivendra.ecom;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+
+@Entity
 public class Product {
-    private final String id;
-    private final String name;
-    private final double price;
+
+    @Id
+    private String id;
+    private String name;
+    private double price;
+
+    // Default constructor (JPA ke liye zaroori hai)
+    public Product() {}
 
     public Product(String id, String name, double price) {
         this.id = id;
@@ -10,20 +20,7 @@ public class Product {
         this.price = price;
     }
 
-    public String getId() {
-        return id;
-    }
-
-    public String getName() {
-        return name;
-    }
-
-    public double getPrice() {
-        return price;
-    }
-
-    @Override
-    public String toString() {
-        return id + " - " + name + " (Rs. " + price + ")";
-    }
+    public String getId() { return id; }
+    public String getName() { return name; }
+    public double getPrice() { return price; }
 }
